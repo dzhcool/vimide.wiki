@@ -37,5 +37,5 @@ source update.sh
 vim +BundleInstall +BundleClean! +qa
 ```
 
-### ui界面展示
-[ui展示](https://raw.githubusercontent.com/wiki/dzhcool/vimide/assets/images/ui.png)
+### UI演示
+![UI演示](https://raw.githubusercontent.com/wiki/dzhcool/vimide/assets/images/ui.png)
